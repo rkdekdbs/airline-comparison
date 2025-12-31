@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>항공사 비교</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>항공사 비교</h1>
+        <p>여러 항공사의 가격과 서비스를 비교해보세요.</p>
+    </header>
+
+    <section id="search-section">
+        <h2>비행 검색</h2>
+        <form id="search-form">
+            <label for="departure">출발지:</label>
+            <input type="text" id="departure" name="departure" required>
+
+            <label for="destination">도착지:</label>
+            <input type="text" id="destination" name="destination" required>
+
+            <label for="date">날짜:</label>
+            <input type="date" id="date" name="date" required>
+
+            <button type="submit">검색</button>
+        </form>
+    </section>
+
+    <section id="compare-section">
+        <h2>비교 결과</h2>
+        <table id="compare-table">
+            <thead>
+                <tr>
+                    <th>항공사</th>
+                    <th>가격</th>
+                    <th>서비스</th>
+                    <th>기타</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 항공사 정보가 여기에 표시됩니다. -->
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>© 2025 항공사 비교 사이트</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
